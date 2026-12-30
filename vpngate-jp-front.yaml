@@ -25,7 +25,7 @@ proxies:
       path: /
       headers:
         Host: front.yidude5.cc.cd
-- name: "JP-01-vpn665363301-1a7d"
+  - name: "JP-01-vpn665363301-1a7d"
     type: openvpn
     server: 126.214.226.73
     port: 1838
